@@ -174,6 +174,16 @@ Para garantir que todas as badges mantenham o padrão visual (3D, cores e tamanh
 
 👉 **[Clique aqui para ler o Guia de Contribuição e baixar o Template](docs/CONTRIBUTING.md)**
 
+## Star History
+
+<a href="https://www.star-history.com/?repos=lubisca%2Fretro-badges&type=timeline&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=lubisca/retro-badges&type=timeline&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=lubisca/retro-badges&type=timeline&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=lubisca/retro-badges&type=timeline&legend=top-left" />
+ </picture>
+</a>
+
 <div align="center">
     <br>
     Feito com 💜.
