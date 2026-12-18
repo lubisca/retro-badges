@@ -166,7 +166,15 @@
 | **macOS** | <img src="assets/MAC-OS-button.png" height="28"> | `<img src="https://raw.githubusercontent.com/lubisca/retro-badges/main/assets/MAC-OS-button.png" height="28" alt="macOS">` |
 
 ---
+## Star History
 
+<a href="https://www.star-history.com/?repos=lubisca%2Fretro-badges&type=timeline&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=lubisca/retro-badges&type=timeline&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=lubisca/retro-badges&type=timeline&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=lubisca/retro-badges&type=timeline&legend=top-left" />
+ </picture>
+</a>
 
 
 <div align="center">
