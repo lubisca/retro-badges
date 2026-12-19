@@ -165,6 +165,7 @@ Click on a category to jump directly to the badges:
 | **Android** | <img src="assets/ANDROID-button.png" height="28"> | `<img src="https://raw.githubusercontent.com/lubisca/retro-badges/main/assets/ANDROID-button.png" height="28" alt="Android">` |
 | **Windows** | <img src="assets/WINDOWS-button.png" height="28"> | `<img src="https://raw.githubusercontent.com/lubisca/retro-badges/main/assets/WINDOWS-button.png" height="28" alt="Windows">` |
 | **Linux** | <img src="assets/LINUX-button.png" height="28"> | `<img src="https://raw.githubusercontent.com/lubisca/retro-badges/main/assets/LINUX-button.png" height="28" alt="Linux">` |
+| **CachyOS** | <img src="assets/CACHYOS-button.png" height="28"> | `<img src="https://raw.githubusercontent.com/lubisca/retro-badges/main/assets/CACHYOS-button.png" height="28" alt="CachyOS">` |
 | **macOS** | <img src="assets/MAC-OS-button.png" height="28"> | `<img src="https://raw.githubusercontent.com/lubisca/retro-badges/main/assets/MAC-OS-button.png" height="28" alt="macOS">` |
 
 ---
