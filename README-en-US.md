@@ -151,6 +151,7 @@ Click on a category to jump directly to the badges:
 | **Godot** | <img src="assets/GODOT-ENGINE-button.png" height="28"> | `<img src="https://raw.githubusercontent.com/lubisca/retro-badges/main/assets/GODOT-ENGINE-button.png" height="28" alt="Godot">` |
 | **Unity** | <img src="assets/UNITY-button.png" height="28"> | `<img src="https://raw.githubusercontent.com/lubisca/retro-badges/main/assets/UNITY-button.png" height="28" alt="Unity">` |
 | **Unreal Engine** | <img src="assets/UNREAL-ENGINE-button.png" height="28"> | `<img src="https://raw.githubusercontent.com/lubisca/retro-badges/main/assets/UNREAL-ENGINE-button.png" height="28" alt="Unreal Engine">` |
+| **Bitwarden** | <img src="assets/BITWARDEN-button.png" height="28"> | `<img src="https://raw.githubusercontent.com/lubisca/retro-badges/main/assets/BITWARDEN-button.png" height="28" alt="Bitwarden">` |
 
 
 
