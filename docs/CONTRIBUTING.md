@@ -1,14 +1,14 @@
-# 🤝 Contribuindo para o Retro Badges
+# Contribuindo para o Retro Badges
 
 Obrigado pelo interesse em contribuir! Este projeto cresce graças à comunidade.
 
 ---
 
-## 🪄 Comece por aqui (Download do Template)
+## Download do Template
 
 Para facilitar sua vida, disponibilizamos o arquivo editável oficial do **Affinity**. Ele já está configurado com as fontes, sombras e tamanhos corretos.
 
-📂 **[Baixar Template Oficial (.af)](/docs/template.af)**
+**[Baixar Template Oficial (.af)](/docs/template.af)**
 
 **Como usar:**
 1. Abra o arquivo no Affinity.
@@ -18,11 +18,11 @@ Para facilitar sua vida, disponibilizamos o arquivo editável oficial do **Affin
 
 ---
 
-## 🛠️ Guia de Design (Regras Técnicas)
+## Guia de Design
 
 Se você não usa o Affinity, siga esta receita para criar a badge do zero:
 
-### 1. Dimensões (A Regra de Ouro 📏)
+### 1. Dimensões 
 * **Altura:** A badge deve ter **exatamente 28 pixels de altura**. Isso é obrigatório.
 * **Largura:** Variável. Você deve aumentar ou diminuir a largura para caber o texto, mas nunca mexer na altura.
 
@@ -33,13 +33,13 @@ Se você não usa o Affinity, siga esta receita para criar a badge do zero:
 * **Cor:** Aplique no FX uma **Sobreposição de Cor** (Color Overlay) definida como **BRANCA** (#FFFFFF).
 * **Sombra:** Adicione no FX uma **Sombra Externa** na cor preta, com raio de **0.3px**.
 
-### 3. O Texto (Tipografia)
+### 3. Tipografia
 * **Fonte Oficial:** Utilize a fonte **VT323**.
 * **Tamanho:** **19 pt**.
 * **Cor:** Sempre **BRANCO** (#FFFFFF).
 * **Alinhamento:** Centralizado verticalmente com o ícone.
 
-### 4. As Cores
+### 4. Cores
 * **Cor Principal (Face):** Use a cor **HEX** oficial listada no [SimpleIcons.](https://simpleicons.org/).
 * **Borda e Sombra:** A borda (contorno) e a sombra inferior (relevo) devem ser da mesma cor: um **tom mais escuro** da cor principal.
 * **Fundo:** Transparente.
@@ -51,7 +51,7 @@ Se você não usa o Affinity, siga esta receita para criar a badge do zero:
 
 ---
 
-## 📜 Convenção de Nomes
+## Convenção de Nomes
 
 Para manter a organização, o nome do arquivo deve seguir este padrão estrito:
 
@@ -60,14 +60,14 @@ Para manter a organização, o nome do arquivo deve seguir este padrão estrito:
     * Tudo em **MAIÚSCULAS**.
     * Use **hífens** `-` no lugar de espaços.
 
-**Exemplos Corretos:**
+**Exemplos:**
 * ✅ `BLENDER-button.png`
 * ✅ `REACT-NATIVE-button.png`
 * ✅ `C-SHARP-button.png`
 
 ---
 
-## 📫 Como Enviar
+## Como Enviar
 
 1.  Faça um **Fork** deste repositório.
 2.  Adicione sua imagem `.png` na pasta **`assets`**.
