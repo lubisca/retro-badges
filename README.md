@@ -167,6 +167,7 @@ Clique em uma categoria para ir direto para as badges:
 | **CachyOS** | <img src="assets/CACHYOS-button.png" height="28"> | `<img src="https://raw.githubusercontent.com/lubisca/retro-badges/main/assets/CACHYOS-button.png" height="28" alt="CachyOS">` |
 | **Zorin OS** | <img src="assets/ZORINOS-button.png" height="28"> | `<img src="https://raw.githubusercontent.com/lubisca/retro-badges/main/assets/ZORINOS-button.png" height="28" alt="Zorin OS">` |
 | **Linux Mint** | <img src="assets/MINT-button.png" height="28"> | `<img src="https://raw.githubusercontent.com/lubisca/retro-badges/main/assets/MINT-button.png" height="28" alt="Linux Mint">` |
+| **Arch Linux** | <img src="assets/ARCHLINUX-button.png" height="28"> | `<img src="https://raw.githubusercontent.com/lubisca/retro-badges/main/assets/ARCHLINUX-button.png" height="28" alt="Arch Linux">` |
 | **macOS** | <img src="assets/MAC-OS-button.png" height="28"> | `<img src="https://raw.githubusercontent.com/lubisca/retro-badges/main/assets/MAC-OS-button.png" height="28" alt="macOS">` |
 
 ---
